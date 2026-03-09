@@ -1,0 +1,369 @@
+ h1 {
+      text-align: center;
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-weight: bold;
+      text-transform: uppercase;
+  
+  }
+  body{
+  background-color:#faf7f2;
+}
+
+/* ===== SAME CARD LOOK ===== */
+.card{
+  border:none;
+  border-radius:16px;
+  box-shadow:0 6px 18px rgba(0,0,0,0.08);
+  height:100%;
+}
+
+/* ===== SAME IMAGE HEIGHT ===== */
+.card-img-top{
+  height:280px;
+  object-fit:cover;
+  border-radius:16px 16px 0 0;
+}
+.card:hover{
+  transform: translateY(-6px);
+}
+.card-body h5{
+  font-family:Georgia, serif;
+  font-weight:600;
+}
+
+.card-body p{
+  font-size:14px;
+  color:#555;
+}
+.mb-5 {
+    margin-bottom: 3rem!important;
+}
+p.contact-para.mb-5 {
+    max-width: 82%;
+    text-align: center;
+    margin: 0 auto;
+    font-size: 19px;
+}
+body{
+  background:#faf7f2;
+}
+
+/* ===== CARD GRID GAP ===== */
+.cards-wrapper{
+  padding: 60px 40px;
+}
+
+/* ===== CARD STYLE ===== */
+.wedding-card{
+  border: none;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  transition: all .3s ease;
+  height: 100%;
+}
+
+.wedding-card:hover{
+  transform: translateY(-6px);
+}
+
+/* ===== IMAGE SIZE SAME ===== */
+.wedding-card img{
+  height: 280px;
+  object-fit: cover;
+  border-radius: 14px 14px 0 0;
+}
+
+/* ===== TEXT ===== */
+.wedding-card h5{
+  font-family: Georgia, serif;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.wedding-card p{
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.price{
+  font-weight: 600;
+}
+
+/* ===== BUTTON ===== */
+.wedding-card .btn{
+  border-radius: 8px;
+  padding: 8px 22px;
+}
+
+
+nav.navbar.navbar-expand-lg.glass-header.fixed-top.mb-5 {
+    background-color: #E9DDCC;
+}
+/* .social-icons i {
+  color: #fff !important;
+  font-size: 18px;
+} */
+
+a i {
+  color: #fff !important;
+}
+
+
+
+.container.py-5.mt-5.mb-5 {
+    padding-top: 5% !important;
+}
+.container.mt-5.mb-5 {
+    padding-top: 5% !important;
+}
+.container.mt-5 {
+    padding-top: 3% !important;
+}
+h1.home-heading-contact {
+    max-width: 70%;
+    margin: 0 auto;
+    margin-top: 4%;
+    font-weight: 600;
+}
+.card:hover {
+    transform: translateY(-6px);
+    transition: 0.5s ease;
+}
+button.btn.btn-light.btn-lg:hover {
+    background: linear-gradient(135deg, var(--main-background-color), var(--main-background2-color));
+    transition: 0.5s ease;
+}
+/* ===== RESPONSIVE GAP ===== */
+@media(max-width:768px){
+  .cards-wrapper{
+    padding: 30px 15px;
+  }
+  .container.mt-5.mb-5 {
+    padding-top: 16% !important;
+}
+.container.py-5.mt-5.mb-5 {
+    padding-top: 16% !important;
+}
+.container.mt-5 {
+    padding-top: 21% !important;
+}
+.col-lg-4.col-md-12 {
+    text-align: center;
+}
+
+.col-lg-4.col-md-6 {
+    text-align: center;
+}
+ul.dropdown-menu.show {
+    text-align: center;
+}
+}
+body{
+  background-color:#faf7f2;
+}
+
+/* Section heading */
+.section-title{
+  text-align:center;
+  margin:50px 0 35px;
+  font-weight:700;
+}
+
+/* Card design */
+.custom-card{
+  border:none;
+  border-radius:18px;
+  box-shadow:0 6px 18px rgba(0,0,0,0.12);
+  overflow:hidden;
+  transition:0.3s ease;
+}
+
+.custom-card:hover{
+  transform:translateY(-6px);
+}
+
+/* Image size fix */
+.custom-card img{
+  height:320px;
+  object-fit:cover;
+}
+
+/* Text */
+.card-body h5{
+  font-weight:600;
+}
+
+.price{
+  font-weight:700;
+  display:block;
+}
+
+/* Button */
+.btn-dark{
+  border-radius:30px;
+  padding:8px 30px;
+}
+
+@media (max-width: 768px) {
+.col-lg-4.col-md-6 {
+    margin: 0 auto;
+    margin-bottom: 24px;
+}
+h2.mb-4 {
+    margin-top: 38px;
+}
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.navbar-brand span {
+  font-weight: 700;
+  letter-spacing: 0.8px;
+}
+
+/* Menu links */
+.nav-link {
+  color: #494747 !important;
+  font-weight: 500;
+}
+
+.nav-link:hover {
+  color: var(--main-bg-color) !important;
+}
+
+/* Dropdown */
+.dropdown-menu {
+  background: rgba(241, 240, 240, 0.95);
+  border: none;
+}
+
+.dropdown-item {
+  color: var(--main-color);
+}
+
+.dropdown-item:hover {
+  background: var(--main-bg-color);
+  color:var(--main-color);
+}
+
+/* Register Button */
+.btn-register {
+  border: 1px solid var(--main-bg-color);
+  color: var(--main-bg-color);
+  padding: 6px 16px;
+  border-radius: 30px;
+  transition: 0.3s;
+}
+
+.btn-register:hover {
+  background: linear-gradient(135deg, #dbcd4c, #5a4b06);
+  color: var(--main-color) !important;
+}
+
+/* Responsive SVG logo */
+.navbar-brand svg {
+  max-width: 180px;
+  height: auto;
+}
+
+@media (max-width: 991px) {
+  .navbar-brand svg {
+    max-width: 140px;
+  }
+  .btn-register {
+    padding: 5px 14px;
+    font-size: 0.9rem;
+  }
+  .nav-link {
+    font-size: 1rem;
+  }
+  html, body {
+    max-width: 100%;
+    overflow-x: hidden;
+}
+}
+
+@media (max-width: 575px) {
+  .navbar-brand svg {
+    max-width: 120px;
+  }
+  .btn-register {
+    width: 100%;
+    text-align: center;
+    margin-top: 8px;
+  }
+  .navbar-nav {
+    text-align: center;
+  }
+  html, body {
+    max-width: 100%;
+    overflow-x: hidden;
+}
+}
+.navbar-brand svg {
+    width: 500px;
+    height: 68px;
+}
+
+/* Tablet */
+@media (max-width: 991px) {
+  .navbar-brand svg {
+    width: 300px;
+  }
+  html, body {
+    max-width: 100%;
+    overflow-x: hidden;
+}
+}
+
+/* Mobile */
+@media (max-width: 575px) {
+  .navbar-brand svg {
+    width: 200px;
+    
+  }
+  html, body {
+    max-width: 100%;
+    overflow-x: hidden;
+}
+  
+}
+.btn-register {
+    border: 1px solid var(--main-bg-color) !important;
+    color: var(--main-bg-color) !important;
+    padding: 6px 16px !important;
+    border-radius: 30px !important;
+    transition: 0.3s !important;
+}
+
+
